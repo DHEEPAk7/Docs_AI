@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+pydantic
+sentence-transformers
+chromadb
+PyMuPDF
+pytesseract
+Pillow
+langchain
+python-dotenv
+streamlit
+ollama
+python-docx  # <-- For .docx
+pandas       # <-- For .csv and .xlsx
+openpyxl     # <-- For .xlsx
+python-pptx  # <-- For .pptx
